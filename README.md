@@ -1,16 +1,20 @@
-## Hi there 👋
+# Sherifdeen Oladosu (Sivanstar) — Sivanstar Digital
 
-<!--
-**sivanstar/sivanstar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Websites, mobile apps & brands, managed to launch**
 
-Here are some ideas to get you started:
+Sivanstar Digital is a Nigeria-based digital studio founded by Sherifdeen Oladosu. We build websites, mobile apps and brand identities for businesses, and manage each project from first brief through design, development and launch. Based in Kwara, Nigeria, we work remotely with clients worldwide, with 50+ projects and five years of experience.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Services
+
+- Website design and development
+- Web application development
+- Mobile app development
+- Brand identity design
+- UI/UX design
+- Project management through to launch
+
+## Links
+
+[Portfolio](https://sherifoladosu.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/sherifdeen-oladosu-a3013a242/) · [X](https://x.com/sivanstar1) · Instagram: [@sivanstar_digital](https://www.instagram.com/sivanstar_digital/)
+
+Kwara, Nigeria · Remote worldwide
